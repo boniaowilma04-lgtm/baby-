@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For You, My Love </title>
+<title>I miss you damn much</title>
 
 <style>
 *{
@@ -17,132 +17,179 @@ body{
     display:flex;
     justify-content:center;
     align-items:center;
+    background:url("loll.jpg") center center/cover no-repeat;
     font-family:Arial, sans-serif;
-    background:url("y.jpg") center center/cover no-repeat;
 }
 
-.container{
-    width:90%;
-    max-width:850px;
-    max-height:90vh;
-    background:rgba(255,255,255,0.88);
-    padding:30px;
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.25);
+}
+
+.scene{
+    width:340px;
+    height:470px;
+    perspective:1200px;
+    z-index:2;
+}
+
+.card{
+    width:100%;
+    height:100%;
+    position:relative;
+    transform-style:preserve-3d;
+    transition:1s;
+    cursor:pointer;
+}
+
+.card.flip{
+    transform:rotateY(180deg);
+}
+
+.front,
+.back{
+    position:absolute;
+    width:100%;
+    height:100%;
     border-radius:20px;
+    overflow:hidden;
+    backface-visibility:hidden;
+    box-shadow:0 15px 35px rgba(0,0,0,.4);
+}
+
+.front{
+    background:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:30px;
+}
+
+.front h1{
+    color:black;
+    margin-bottom:15px;
+}
+
+.front p{
+    color:#555;
+}
+
+.front span{
+    margin-top:30px;
+    color:#999;
+    font-size:14px;
+}
+
+.back{
+    background:white;
+    transform:rotateY(180deg);
+    padding:25px;
     overflow-y:auto;
-    box-shadow:0 8px 20px rgba(0,0,0,.3);
 }
 
-.container::-webkit-scrollbar{
-    width:8px;
-}
-
-.container::-webkit-scrollbar-thumb{
-    background:#888;
-    border-radius:10px;
-}
-
-.container::-webkit-scrollbar-track{
-    background:#eee;
-}
-
-h2{
-    margin-bottom:10px;
-}
-
-p{
+.back h2{
+    text-align:center;
     margin-bottom:20px;
 }
 
-button{
-    padding:12px 30px;
-    margin:10px;
-    border:none;
-    border-radius:30px;
-    background:black;
-    color:white;
-    font-size:17px;
-    cursor:pointer;
-    transition:.3s;
-}
-
-button:hover{
-    transform:scale(1.05);
-}
-
-#messagePage{
-    display:none;
-}
-
 .message{
-    font-family:Arial, sans-serif;
-    font-size:18px;
-    color:black;
+    color:#333;
+    font-size:17px;
     line-height:1.8;
-    text-align:left;
+    text-align:justify;
     white-space:pre-line;
-    padding:10px;
+}
+
+.back::-webkit-scrollbar{
+    width:7px;
+}
+
+.back::-webkit-scrollbar-thumb{
+    background:#bbb;
+    border-radius:20px;
+}
+
+.button{
+    margin-top:25px;
+    text-align:center;
+}
+
+button{
+    padding:10px 25px;
+    border:none;
+    border-radius:25px;
+    background:brown;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
 }
 </style>
 </head>
 
 <body>
 
-<div class="container">
+<div class="overlay"></div>
 
-    <!-- First Page -->
-    <div id="homePage">
-        <h2>❤️ For You, My Love ❤️</h2>
-        <p>Tap the button below to read my heart.</p>
+<div class="scene">
 
-        <button onclick="showMessage()">Start</button>
-    </div>
+<div class="card" id="card">
 
-    <!-- Message Page -->
-    <div id="messagePage">
+<div class="front">
+<h1>I miss you</h1>
 
-        <div class="message">
+<p>
+I have something to tell you...
+</p>
 
-There's also something I want to clear up because it's been weighing on my heart. About those TikTok lives, I never joined them because I wanted to get close to him or because of the free coffee he kept offering. You know me better than anyone. I'm not that kind of girl, and I'm not someone who seeks attention from other guys.
+<span>Tap this card to open.</span>
 
-I was never interested in him, and I never had any intention of meeting him or entertaining him. I was simply being polite, and I realize now that my actions may have looked different from how I meant them. I'm sorry for putting you in a position where you had reasons to doubt me.
+</div>
 
-The truth is, if all I wanted was someone to treat me or buy me coffee, I would never have looked anywhere else because you were always enough for me. My heart wasn't looking for another person it has always been with you. I understand why you were hurt, and I don't expect you to forget everything overnight. I only hope you'll believe me when I say that I never wanted anyone else, and I never wanted to replace you.
+<div class="back">
 
-I've been thinking about everything that's happened between us these past few months and days. I know I've made mistakes, and I'm truly sorry for all the pain and disappointment I caused. If I could go back and do things differently, I would. I carry the weight of my mistakes every day, and I genuinely regret them.
+<h2>Jay-r Fidel</h2>
 
-I also want to apologize for the things I said that hurt you. I know some of my words made you question my love and my loyalty, and I'm deeply sorry for that. The truth is, those things I said were never real. They didn't come from my heart. I know myself, and I know that no matter what happens, my heart has only ever been yours. I have never wanted anyone else because, to me, you have always been enough. Even when I was hurt, emotional, or overwhelmed, it never changed the fact that I only wanted you.
+<div class="message">
 
-Even though we're not together right now and we're miles apart, my feelings for you haven't changed. I still love you with all my heart. Distance has never changed how much you mean to me. It has only made me realize how important you are and how much I miss having you in my life.
+I miss us when we were together. I miss finally being able to see you after waiting for so long because of our long-distance relationship. Every moment we spent together felt so special because we knew how much time and distance it took just to be in each other's presence.
 
-I also want to be honest about something that's been hurting me. Seeing you duo in ML with another girl made my heart ache. I know I can't assume what it means, but it made me feel insecure. I started comparing myself to her and wondering if she has qualities that I don't have or if she's able to make you happier in ways I couldn't. Those thoughts have been painful, even though I know they're coming from my own fears and insecurities.
+I miss your smile, your hugs, the way we laughed over the smallest things, and the comfort of simply sitting beside you. Those moments were never ordinary to me they were the happiest memories I have.
 
-I'm not telling you this to make you feel guilty or to control who you spend time with. I just wanted to be honest about how I feel because I don't want to hide my emotions from you.
+Sometimes I close my eyes and replay those days in my mind, wishing I could go back just to hold your hand one more time. I miss looking at you instead of through a screen. I miss hearing your voice in person instead of through a call. I miss the feeling of finally saying, "We're together," after waiting for what felt like forever.
 
-I know saying "I'm sorry" isn't enough to fix everything. That's why I'm choosing to work on myself instead of only making promises. I want to become a better person not just for you, but for myself too. I want to learn from my mistakes, communicate better, be more patient, understand you more, and become someone who brings peace instead of pain. I know growth takes time, but I'm willing to do the work every single day.
+I know we can't turn back time, but if I had one wish, it would be to experience those moments with you all over again. No matter how far apart we are or how things have changed between us, those memories will always have a special place in my heart.
 
-If one day your heart finds room to forgive me, I would be grateful. And if life gives us another chance, I promise I'll treasure it with everything I have. I can't promise to be perfect, but I can promise to keep growing, to keep learning, and to love you with honesty, respect, and sincerity.
+I miss you, but more than that... I miss us. I miss the love we shared, the time we finally had together, and the happiness we felt after enduring the distance. If life ever gives us another chance, I promise I'll cherish every second with you even more than I did before.
 
-I love you more than words can ever explain. My heart is still waiting, still hoping, and still choosing you. If you're willing to forgive me and accept me again, I promise I'll do everything I can to become a better version of myself. I don't want to lose what we had, and I pray that this isn't the end of our story.
+I love you.
+Always.
+</div>
 
-        </div>
+<div class="button">
+<button onclick="closeCard(event)">Close</button>
+</div>
 
-        <div style="text-align:center; margin-top:20px;">
-            <button onclick="goBack()">Back</button>
-        </div>
+</div>
 
-    </div>
+</div>
 
 </div>
 
 <script>
-function showMessage(){
-    document.getElementById("homePage").style.display="none";
-    document.getElementById("messagePage").style.display="block";
-}
+const card=document.getElementById("card");
 
-function goBack(){
-    document.getElementById("messagePage").style.display="none";
-    document.getElementById("homePage").style.display="block";
+card.addEventListener("click",function(e){
+if(!e.target.matches("button")){
+card.classList.add("flip");
+}
+});
+
+function closeCard(e){
+e.stopPropagation();
+card.classList.remove("flip");
 }
 </script>
 
